@@ -1,0 +1,74 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    line-height: 1.8;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* The name at the very top */
+center h3 {
+    padding: 20px 0;
+    color: #555;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+/* Header Section */
+.header {
+    background: #ffffff;
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 1px solid #e1e4e8;
+}
+
+.header h1 {
+    font-size: 3rem;
+    color: #1a73e8;
+    font-weight: 300;
+}
+
+/* Main Content Section */
+.content {
+    flex: 1;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: justify;
+}
+
+.content p {
+    font-size: 1.2rem;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+/* Footer Section */
+.footer {
+    background-color: #202124;
+    color: #bdc3c7;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: auto;
+}
+
+.footer p {
+    margin: 5px 0;
+    font-size: 0.9rem;
+}
+
+.footer p:first-child {
+    color: #8ab4f8; /* Email color */
+}
